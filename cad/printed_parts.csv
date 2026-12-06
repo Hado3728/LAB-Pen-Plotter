@@ -1,0 +1,46 @@
+part,qty,material / settings,colour,print size mm (as oriented),volume cm3 (each)
+post_front_L,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,30 x 30 x 77,36.1
+post_front_R,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,30 x 30 x 77,27.3
+foot_tpu,2,"TPU 95A, black",black,30 x 30 x 10,8.1
+button_cap,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",graphite / black,15 x 15 x 5,0.5
+light_ring,1,PETG clear (natural),clear,22 x 22 x 2,0.4
+rear_corner_L,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,40 x 20 x 39,25.4
+rear_corner_R,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,40 x 20 x 65,32.6
+motor_plate_B,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,53 x 46 x 8,7.4
+motor_cradle_B,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,42 x 48 x 101,29.1
+motor_plate_A,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,53 x 46 x 8,7.4
+motor_cradle_A,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,42 x 48 x 91,27.3
+end_block_L,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,40 x 52 x 37,62.7
+end_block_R,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,40 x 52 x 37,62.7
+carriage,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,56 x 62 x 112,124.8
+slider,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,40 x 30 x 76,24.9
+pen_pad,1,"TPU 95A, black",black,2 x 9 x 24,0.4
+pushrod,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,75 x 29 x 7,3.5
+servo_bracket,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,20 x 30 x 48,6.7
+servo_arm,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",graphite / black,26 x 15 x 3,0.4
+chain_tray_1of2,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,16 x 180 x 8,8.9
+chain_tray_2of2,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,16 x 180 x 8,8.9
+chain_tray_bracket,3,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,24 x 16 x 25,3.4
+chain_end_bracket,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,16 x 28 x 18,2.6
+tower_left,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,187 x 77 x 133,227.6
+tower_right,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,187 x 77 x 133,228.6
+tower_cover_L,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,187 x 77 x 8,48.0
+tower_cover_R,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,187 x 77 x 8,48.0
+light_pipe,1,PETG clear (natural),clear,144 x 12 x 5,5.8
+led_holder,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",graphite / black,162 x 12 x 3,5.8
+mainboard_tray,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",graphite / black,104 x 49 x 9,15.7
+power_cradle,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",graphite / black,77 x 36 x 14,13.0
+pen_dock,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,24 x 21 x 22,6.1
+dock_cap_tpu,1,"TPU 95A, black",black,13 x 13 x 10,0.9
+bed_carrier_00,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",graphite / black,155 x 208 x 8,76.9
+bed_carrier_01,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",graphite / black,155 x 182 x 8,67.7
+bed_carrier_10,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",graphite / black,155 x 208 x 8,77.2
+bed_carrier_11,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",graphite / black,155 x 182 x 8,65.3
+sheet_pin,4,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",teal,6 x 6 x 13,0.3
+corner_stop,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",teal,43 x 43 x 13,0.9
+magnet_button,2,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",graphite / black,20 x 20 x 5,1.3
+hinge_tower_leaf,2,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",graphite / black,40 x 12 x 12,1.9
+hinge_lid_leaf,2,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",graphite / black,28 x 33 x 10,2.9
+lid_rest_L,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",graphite / black,24 x 26 x 13,3.3
+lid_rest_R,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",graphite / black,24 x 26 x 13,3.3
+tolerance_coupon,1,"PETG or ASA, 0.2 mm layers, 4 walls, 30 % gyroid",matte white,90 x 40 x 6,16.0
