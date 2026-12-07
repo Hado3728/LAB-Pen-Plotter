@@ -1,3 +1,0 @@
-(sym_lib_table
-  (lib (name "PenPlotter")(type "KiCad")(uri "${KIPRJMOD}/PenPlotter.kicad_sym")(options "")(descr "Lab Record Plotter modules"))
-)
